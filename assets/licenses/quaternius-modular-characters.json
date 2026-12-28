@@ -1,0 +1,16 @@
+{
+  "creator": "Quaternius",
+  "license": "CC0",
+  "assets": [
+    {
+      "file": "models/punk.glb",
+      "pack": "Ultimate Modular Men Pack",
+      "source": "https://quaternius.com/packs/ultimatemodularcharacters.html"
+    },
+    {
+      "file": "models/punk_woman.glb",
+      "pack": "Ultimate Modular Women Pack",
+      "source": "https://quaternius.com/packs/ultimatemodularwomen.html"
+    }
+  ]
+}

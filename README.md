@@ -1,14 +1,17 @@
-# El sendero del aprendiz
+# Naruto: Uzumaki Chronicles — aventura web
 
-Juego original de acción ninja 3D para navegador, tomando como referencia algunos sistemas generales de los juegos de aventura de PS2: misiones por encargo, combate contra varios rivales, chakra, objetos, apoyo aliado y preparación en campamento. Usa personajes, nombres, mundo, historia, escenarios y arte originales; no incluye material de Naruto.
+Recreación fan made de acción y aventura para navegador, con una campaña de 25 misiones, combate 3D contra grupos, encargos, aliados, chakra, clones, inventario y campamento. Las misiones y los personajes principales siguen la etapa original de Naruto; los modelos 3D incluidos son recursos CC0 y el código del juego es propio.
 
 ## Contenido jugable
 
-- Aldea explorable con tablón de encargos, campamento y arco de salida.
-- Tres encargos con objetivos distintos: despejar una ruta, recuperar paquetes mientras se derrota a los guardias y vencer a un duelista.
-- Cámara en tercera persona, escenario 3D con sombras, modelos low-poly articulados y animación de carrera/ataques.
-- Combate con combo de tres golpes, golpe fuerte, kunai, sustitución, técnica de chakra cargada y apoyo de compañera.
-- Fichas de mejora compradas con Virtud y progreso guardado en el navegador.
+- Aldea de la Hoja explorable con sala del Hokage, encargos, campamento y salida a misión.
+- Campaña de 25 misiones, desde *Delivery Service* y *Shop Assistant* hasta *Mass Disappearances* y *Final Battle*.
+- Objetivos de combate, búsqueda, escolta y duelo; los encargos se desbloquean a medida que se completan.
+- Cámara fija en tercera persona y movimiento relativo a cámara, con aceleración, carrera y animaciones articuladas de locomoción/ataque.
+- Combate con combo, golpe fuerte, kunai, sustitución, golpe de chakra, hasta cuatro clones de ataque y apoyo de aliado.
+- Selección de Sasuke, Sakura, Shikamaru o Choji; Sakura usa un modelo femenino riggeado y los aliados cambian sus paletas y técnicas.
+- Escoltas con caravana móvil, integridad visible y enemigos que preparan sus golpes antes de atacar.
+- Mejoras, compra de kunai, descanso y progreso guardados en el navegador.
 - Controles de teclado y botones táctiles.
 
 ## Ejecutar
@@ -23,21 +26,29 @@ El juego actual es de un jugador y no requiere un servidor de partidas. No tiene
 
 ## Controles
 
-- WASD o flechas: moverse
+- En los menús: Tab para recorrer botones y Enter para confirmar
+- W/S: avanzar y retroceder respecto de la cámara; A/D: desplazarse a izquierda y derecha, siempre siguiendo la orientación actual de la cámara
+- Las acciones principales quedan en el bloque de seis teclas: I/O/P en la fila superior y J/K/L debajo
+- Flechas: mover en esas mismas direcciones
 - Shift: correr
 - J: golpe rápido; pulsaciones seguidas encadenan el combo
-- U: golpe fuerte
-- K: lanzar kunai
+- K: golpe fuerte
+- L: pedir apoyo del aliado
 - Mantener I y soltar: cargar chakra y ejecutar la técnica
+- O: lanzar kunai
+- Mantener P y soltar: cargar chakra y coordinar clones de ataque; si ya controlás al aliado, ejecuta su técnica de apoyo
+- C: lanzar rápidamente clones coordinados
 - Espacio o X: esquivar
-- L: pedir apoyo de la compañera
+- Q: cambiar entre Naruto y el aliado
 - E: interactuar en la aldea, recoger paquetes y regresar tras el objetivo
 - Escape: abrir campamento
 
-## Referencia de diseño
+## Referencias de diseño
 
-El manual de *Naruto: Uzumaki Chronicles* describe la selección de encargos y el campamento en el mapa, además de sistemas de chakra/técnicas, objetos, apoyo y placas de habilidades. Esta demo toma esos tipos de sistemas como inspiración general y los adapta a un universo original.
+El manual describe la pantalla de la Aldea de la Hoja, la sala del Hokage, mapa con encuentros aleatorios, campamento, selección de equipo, misiones por rango, Virtud y técnicas cargadas de chakra. La versión web reinterpreta esos sistemas y los adapta a controles de teclado y pantalla táctil.
 
 - [Manual: mapa y campamento](https://www.gamingalexandria.com/ps2/Naruto%20Uzumaki%20Chronicles/Naruto%20Uzumaki%20Chronicles%20-%20Manual.pdf#page=10)
 - [Manual: controles y técnicas](https://www.gamingalexandria.com/ps2/Naruto%20Uzumaki%20Chronicles/Naruto%20Uzumaki%20Chronicles%20-%20Manual.pdf#page=9)
 - [Manual: fichas de habilidades](https://www.gamingalexandria.com/ps2/Naruto%20Uzumaki%20Chronicles/Naruto%20Uzumaki%20Chronicles%20-%20Manual.pdf#page=14)
+
+Los recursos de personaje y árboles se acreditan en [ASSET_CREDITS.md](assets/licenses/ASSET_CREDITS.md).
